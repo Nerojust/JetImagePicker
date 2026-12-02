@@ -1065,5 +1065,16 @@
       "count": 5,
       "uniques": 4
     }
+  },
+  {
+    "date": "2026-12-01",
+    "views": {
+      "count": 1,
+      "uniques": 1
+    },
+    "clones": {
+      "count": 21,
+      "uniques": 14
+    }
   }
 ]
