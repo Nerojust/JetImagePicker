@@ -1373,5 +1373,16 @@
       "count": 5,
       "uniques": 3
     }
+  },
+  {
+    "date": "2026-12-29",
+    "views": {
+      "count": 0,
+      "uniques": 0
+    },
+    "clones": {
+      "count": 8,
+      "uniques": 5
+    }
   }
 ]
